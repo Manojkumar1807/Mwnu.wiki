@@ -7,7 +7,3 @@ Group no 11
 |3|mangalam|Bihar|calculation|CS(AI)|
 |4|Manoj Kumar|hubli|cricket|EC|
 
-
-
-
-

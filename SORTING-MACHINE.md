@@ -1,4 +1,4 @@
-## Colour Sorting Machine:----
+## Coin Sorting Machine:----
 
 Application-->
 

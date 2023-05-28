@@ -9,4 +9,3 @@ Group no 11
 
 ![](https://c4.wallpaperflare.com/wallpaper/999/199/777/artwork-typography-wallpaper-preview.jpg)
 
-
